@@ -1,0 +1,38 @@
+[33mcommit 54178bc6ce898c5666fb804f48adb7f9bf08789f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: ayushshrma16-cloud <ayushshrma16@gmail.com>
+Date:   Wed Dec 30 08:08:12 2026 +0000
+
+    Fix package imports and keep hand_vfx ready
+
+ hand_vfx/__pycache__/effect.cpython-314.pyc    | Bin [31m26410[m -> [32m26459[m bytes
+ hand_vfx/__pycache__/gestures.cpython-314.pyc  | Bin [31m3289[m -> [32m3303[m bytes
+ hand_vfx/__pycache__/hand_fx.cpython-314.pyc   | Bin [31m18566[m -> [32m18611[m bytes
+ hand_vfx/__pycache__/smoothing.cpython-314.pyc | Bin [31m3935[m -> [32m3949[m bytes
+ hand_vfx/__pycache__/tracker.cpython-314.pyc   | Bin [31m8094[m -> [32m8108[m bytes
+ 5 files changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit 22d09ba9f0c008aaa311d9b897e0157eeeb35047[m
+Author: ayushshrma16-cloud <ayushshrma16@gmail.com>
+Date:   Wed Dec 30 07:59:46 2026 +0000
+
+    Fix package imports in hand_fx.py
+
+ hand_vfx/hand_fx.py | 6 [32m+++[m[31m---[m
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+[33mcommit 46a45082a78bb012a58e67a8d2f74e0064cb90cd[m
+Author: ayushshrma16-cloud <ayushshrma16@gmail.com>
+Date:   Wed Dec 30 07:56:10 2026 +0000
+
+    Add assets, update hand_vfx imports, and sync project
+
+ hand_vfx/__pycache__/effect.cpython-314.pyc    | Bin [31m0[m -> [32m26410[m bytes
+ hand_vfx/__pycache__/gestures.cpython-314.pyc  | Bin [31m0[m -> [32m3289[m bytes
+ hand_vfx/__pycache__/hand_fx.cpython-314.pyc   | Bin [31m0[m -> [32m18566[m bytes
+ hand_vfx/__pycache__/smoothing.cpython-314.pyc | Bin [31m0[m -> [32m3935[m bytes
+ hand_vfx/__pycache__/tracker.cpython-314.pyc   | Bin [31m0[m -> [32m8094[m bytes
+ hand_vfx/assets/Readme.md                      |   6 [32m++++++[m
+ hand_vfx/assets/doom_panel.mp4                 |   0
+ hand_vfx/effect.py                             |   2 [32m+[m[31m-[m
+ hand_vfx/tracker.py                            |   6 [32m+++[m[31m---[m
+ 9 files changed, 10 insertions(+), 4 deletions(-)
