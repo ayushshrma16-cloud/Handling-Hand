@@ -10,13 +10,13 @@ import urllib.request
 
 import cv2
 import numpy as np
-
+from hand_vfx.gestures import INDEX_TIP, THUMB_TIP, hand_size, palm_center
 import mediapipe as mp
 from mediapipe.tasks import python as mp_python
 from mediapipe.tasks.python import vision
 
-from gestures import dist
-from smoothing import OneEuro
+from hand_vfx.gestures import dist
+from hand_vfx.smoothing import OneEuro
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(HERE, "models", "hand_landmarker.task")

@@ -10,7 +10,7 @@ import sys
 import cv2
 import numpy as np
 
-from gestures import INDEX_TIP, THUMB_TIP, hand_size, palm_center
+from hand_vfx.gestures import INDEX_TIP, THUMB_TIP, hand_size, palm_center
 
 DEFAULT_COLOR = (30, 255, 170)   # BGR, a yellow-green. Same as "#aaff1e" so this should be gooood
 
