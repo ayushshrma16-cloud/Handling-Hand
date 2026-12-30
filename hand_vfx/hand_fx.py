@@ -26,9 +26,9 @@ import time
 import cv2
 
 from hand_vfx.effect import (DEFAULT_COLOR, FingerPanel, PalmCircles, PanelArt, hex_to_bgr)
-from gestures import INDEX_TIP, THUMB_TIP, is_l_pose, is_open_palm, pose_name
-from smoothing import Ease
-from tracker import MODEL_PATH, HandTracker
+from hand_vfx.gestures import INDEX_TIP, THUMB_TIP, is_l_pose, is_open_palm, pose_name
+from hand_vfx.smoothing import Ease
+from hand_vfx.tracker import MODEL_PATH, HandTracker
 
 # if you don't pass --panel, this clip is used (when it exists)
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
